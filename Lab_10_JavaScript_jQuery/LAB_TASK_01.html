@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Information Display</title>
+</head>
+<body>
+
+    <div id="studentInfo"></div>
+
+    <script>
+        // Declare variables for student information
+        let studentName = "Huzaifa Sajjad";
+        let rollNumber = "2601624";
+        let department = "Software Engineering";
+        let semester = "1st (Fall 2026)";
+
+        // Display information using headings, paragraphs, and innerHTML
+        document.getElementById("studentInfo").innerHTML =
+            "<h2>Student Information</h2>" +
+            "<p><strong>Name:</strong> " + studentName + "</p>" +
+            "<p><strong>Roll Number:</strong> " + rollNumber + "</p>" +
+            "<p><strong>Department:</strong> " + department + "</p>" +
+            "<p><strong>Semester:</strong> " + semester + "</p>";
+    </script>
+
+</body>
+</html>
