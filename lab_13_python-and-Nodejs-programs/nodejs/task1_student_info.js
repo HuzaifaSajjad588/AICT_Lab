@@ -1,4 +1,5 @@
 // Task 1: Student Information System
+// Student: Huzaifa Sajjad | Roll No: 2601624 | Program: BSSE Eve
 
 let name = "Huzaifa Sajjad";
 let rollNumber = "2601624";

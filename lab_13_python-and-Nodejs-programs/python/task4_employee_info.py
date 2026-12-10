@@ -1,7 +1,8 @@
 # Task 4: Employee Information
+# Student: Huzaifa Sajjad | Roll No: 2601624 | Program: BSSE Eve
 
-employee_name = "Sara Ahmed"
-employee_id = "EMP-101"
+employee_name = "Huzaifa Sajjad"
+employee_id = "2601624"
 designation = "Software Developer"
 monthly_salary = 85000
 

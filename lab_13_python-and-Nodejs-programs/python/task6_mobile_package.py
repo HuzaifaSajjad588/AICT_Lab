@@ -1,6 +1,7 @@
 # Task 6: Mobile Package
+# Student: Huzaifa Sajjad | Roll No: 2601624 | Program: BSSE Eve
 
-customer_name = "Ayesha Noor"
+customer_name = "Huzaifa Sajjad"
 mobile_number = "0300-1234567"
 package_name = "Monthly Super Card"
 monthly_charges = 1200

@@ -1,7 +1,8 @@
 // Task 4: Employee Information
+// Student: Huzaifa Sajjad | Roll No: 2601624 | Program: BSSE Eve
 
-let employeeName = "Sara Ahmed";
-let employeeId = "EMP-101";
+let employeeName = "Huzaifa Sajjad";
+let employeeId = "2601624";
 let designation = "Software Developer";
 let monthlySalary = 85000;
 

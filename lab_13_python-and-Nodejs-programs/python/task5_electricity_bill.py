@@ -1,7 +1,8 @@
 # Task 5: Electricity Bill
+# Student: Huzaifa Sajjad | Roll No: 2601624 | Program: BSSE Eve
 
-consumer_name = "Usman Ali"
-meter_number = "MTR-55021"
+consumer_name = "Huzaifa Sajjad"
+meter_number = "MTR-2601624"
 units_consumed = 250
 rate_per_unit = 10
 

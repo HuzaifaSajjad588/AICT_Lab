@@ -1,4 +1,5 @@
 // Task 2: Shopping Bill
+// Student: Huzaifa Sajjad | Roll No: 2601624 | Program: BSSE Eve
 
 let productName = "Notebook";
 let price = 150;

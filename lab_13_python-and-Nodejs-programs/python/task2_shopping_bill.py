@@ -1,4 +1,5 @@
 # Task 2: Shopping Bill
+# Student: Huzaifa Sajjad | Roll No: 2601624 | Program: BSSE Eve
 
 product_name = "Notebook"
 price = 150

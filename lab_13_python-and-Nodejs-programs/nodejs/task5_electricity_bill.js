@@ -1,7 +1,8 @@
 // Task 5: Electricity Bill
+// Student: Huzaifa Sajjad | Roll No: 2601624 | Program: BSSE Eve
 
-let consumerName = "Usman Ali";
-let meterNumber = "MTR-55021";
+let consumerName = "Huzaifa Sajjad";
+let meterNumber = "MTR-2601624";
 let unitsConsumed = 250;
 let ratePerUnit = 10;
 

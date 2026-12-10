@@ -1,6 +1,7 @@
 // Task 6: Mobile Package
+// Student: Huzaifa Sajjad | Roll No: 2601624 | Program: BSSE Eve
 
-let customerName = "Ayesha Noor";
+let customerName = "Huzaifa Sajjad";
 let mobileNumber = "0300-1234567";
 let packageName = "Monthly Super Card";
 let monthlyCharges = 1200;
