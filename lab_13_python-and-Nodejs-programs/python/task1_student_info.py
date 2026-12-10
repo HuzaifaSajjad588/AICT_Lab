@@ -1,9 +1,9 @@
 # Task 1: Student Information System
 
-name = "Ali Khan"
-roll_number = "BSSE-001"
+name = "Huzaifa Sajjad"
+roll_number = "2601624"
 semester = "1st"
-department = "Software Engineering"
+department = "Software Engineering (BSSE Eve)"
 
 print("----- Student Information -----")
 print("Name:", name)
